@@ -1,4 +1,5 @@
 <script lang="ts">
+  const year = new Date().getFullYear();
 </script>
 
 <footer class="layout-md mt-3 text-lg flex flex-col">
@@ -16,6 +17,7 @@
       target="_blank">@jaxdunfee</a
     >
   </div>
+  <p class="mt-6 text-sm text-neutral-500">&copy; {year} Jax Dunfee</p>
 </footer>
 
 <style lang="postcss">
