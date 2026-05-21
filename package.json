@@ -15,7 +15,7 @@
     "@fontsource/newsreader": "5.2.10",
     "@sveltejs/adapter-node": "5.3.2",
     "lucide-svelte": "0.544.0",
-    "svelte": "^5.53.6",
+    "svelte": "^5.55.7",
     "svelte-migrate": "1.10.1"
   },
   "devDependencies": {
